@@ -1,9 +1,10 @@
 {
-  "version": "1.0.8",
+  "version": "1.1.0",
   "SketchUp_Support": "Minimum 2021",
-  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Rebars-Builder-Update/releases/download/v1.0.8/anzia_rebars_builder_v1_0_8.rbz",
+  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Rebars-Builder-Update/releases/download/v1.1.0/anzia_rebars_builder_v1_1_0.rbz",
   "changelog": [
-    "Fix Release Plugin",
-    "Make Rebars Faster In SketchUp"
+    "Tambahan Fitur Pembesian Kolom L & T",
+    "perubahan system perletakan besi utama pada column rebars dan pedestal, sehingga mampu membuat tulangan utama lebih dari 12 titik",
+    "perbaikan tampilan dialog"
   ]
 }
