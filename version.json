@@ -1,10 +1,13 @@
 {
-  "version": "1.1.0",
+  "version": "1.3.0",
   "SketchUp_Support": "Minimum 2021",
-  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Rebars-Builder-Update/releases/download/v1.1.0/anzia_rebars_builder_v1_1_0.rbz",
+  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Rebars-Builder-Update/releases/download/v1.3.0/anzia_rebars_builder_v1_3_0.rbz",
   "changelog": [
-    "Tambahan Fitur Pembesian Kolom L & T",
-    "perubahan system perletakan besi utama pada column rebars dan pedestal, sehingga mampu membuat tulangan utama lebih dari 12 titik",
-    "perbaikan tampilan dialog"
+    "Tambahan Pembesian stek kolom pada column rebars",
+    "Tambahan system pembesian tumpuan-lapangan pada column rebars",
+    "Tambahan Type besi tumpuan-lapangan pada beam rebars",
+    "perbaikan kait besi",
+    "Penyesuaian diagram preview",
+    "perbaikan system keamanan license"
   ]
 }
